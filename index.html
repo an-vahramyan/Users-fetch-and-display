@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch and Display Users</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <h1>Users Directory</h1>
+
+  <div class="controls">
+    Show
+    <select id="count" title="select">
+      <option value="3">3</option>
+      <option value="5" selected>5</option>
+      <option value="7">7</option>
+      <option value="10">10</option>
+    </select>
+    users
+    <button onclick="showUsers()">Show Users</button>
+  </div>
+
+  <p id="status"></p>
+
+  <div class="grid" id="grid"></div>
+
+    <script src="script/script.js"></script>
+</body>
+</html>
